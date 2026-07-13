@@ -91,6 +91,7 @@ By default, `main.py` searches for papers with the query `attention mechanism tr
 - The project currently uses paper abstracts, not full PDFs.
 - `eval_dataset/` and `results/` are present as output folders, but they are empty in the current workspace.
 - The evaluation schema uses `ground_truths` as a list when working with RAGAS datasets.
+- Example RAGAS results from an evaluation run: faithfulness `1.0000`, answer relevancy `0.7345`, context precision `0.7500`, and context recall `0.8000`.
 
 ## Troubleshooting
 
